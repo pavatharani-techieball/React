@@ -1,0 +1,101 @@
+.container {
+  width: 95%;
+  margin: auto;
+  padding: 20px;
+  background: aliceblue;
+  min-height: 100vh;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+.header h1 {
+  font-size: 32px;
+  color:black;
+}
+.header button {
+  background:blue;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+.filter-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+.filter-bar input,
+.filter-bar select {
+  padding: 12px;
+  border: 1px solid;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 320px;
+}
+.product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+.card-header h3 {
+  font-size: 18px;
+  color:black;
+  margin: 0;
+}
+.icons span {
+  cursor: pointer;
+  font-size: 18px;
+  margin-left: 12px;
+}
+.info {
+  padding: 0 15px 15px;
+}
+.info p {
+  margin: 8px 0;
+  color:black;
+  word-break: break-word;
+}
+.spinner-container {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ddd;
+  border-top: 5px solid blue;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
